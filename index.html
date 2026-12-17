@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rutuja Chougale – Statistical Programmer Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Rutuja Chougale, a clinical statistical programmer in Mumbai. Shows SDTM, ADaM and TLF projects in SAS and R, skills, experience and contact links. Styled like a modern single-page developer or data science portfolio.">
+<style>
+:root{--bg:#faf9f6;--surface:#ffffff;--text:#1d1b2e;--muted:#6a667d;--line:#e6e2da;--accent:#6d4aff;--accent2:#00a3b8;--chip:#f0ecff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121120;--surface:#1b1930;--text:#f2f0fa;--muted:#a29fbb;--line:#2e2b48;--accent:#a592ff;--accent2:#4fd1e0;--chip:#2a2650}}
+:root[data-theme="dark"]{--bg:#121120;--surface:#1b1930;--text:#f2f0fa;--muted:#a29fbb;--line:#2e2b48;--accent:#a592ff;--accent2:#4fd1e0;--chip:#2a2650}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:700;letter-spacing:-.02em}
+.links{display:flex;gap:18px;font-size:14px;color:var(--muted);overflow-x:auto}
+.links a:hover{color:var(--accent)}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line);background:var(--surface)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero{padding:84px 0 56px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;letter-spacing:-.04em;margin:14px 0 10px}
+.tag{font-size:clamp(18px,3vw,24px);color:var(--muted);margin:0 0 18px}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{max-width:640px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:48px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-size:30px;letter-spacing:-.03em}
+.stat span{font-size:13px;color:var(--muted)}
+.marquee{border-block:1px solid var(--line);padding:14px 0;font-size:12px;letter-spacing:.14em;color:var(--muted);text-align:center}
+section{padding:72px 0}
+.num{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:600}
+h2{font-size:clamp(28px,5vw,44px);letter-spacing:-.03em;margin:8px 0 8px;line-height:1.1}
+.sub{color:var(--muted);max-width:620px;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0;font-size:20px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.kpi{font-size:13px;font-weight:600;color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);color:var(--accent);font-size:12px;padding:3px 10px;border-radius:999px;font-weight:500}
+.card .more{margin-top:auto;font-size:14px;font-weight:600;color:var(--accent)}
+.tl{border-left:2px solid var(--line);padding-left:24px;display:grid;gap:30px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.job .d{font-size:12px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.job h3{margin:4px 0 2px;font-size:20px}
+.job .o{color:var(--muted);font-size:14px;margin-bottom:8px}
+.job ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.contact{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:56px 22px}
+.contact a.mail{font-size:clamp(18px,4vw,28px);font-weight:700;color:var(--accent);word-break:break-all}
+footer{padding:30px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home">Rutuja Chougale</a>
+<div class="links"><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Statistical Programmer · Clinical SAS Programmer</div>
+<h1>Rutuja<br><span class="grad">Chougale</span></h1>
+<p class="tag">Clean data. Validated results. Audit-ready.</p>
+<p class="lead">M.Sc. Statistics postgraduate who programs and validates SDTM and ADaM datasets and tables, listings and figures for clinical trials in SAS and R, with double programming and SOP-compliant documentation.</p>
+<div class="cta">
+<a class="btn p" href="#work">Explore my work ↗</a>
+<a class="btn" href="mailto:rutujachougale19@gmail.com">Get in touch</a>
+</div>
+<div class="stats">
+<div class="stat"><b>1,191</b><span>AE events matched to official ADAE</span></div>
+<div class="stat"><b>254</b><span>patients in CDISC pilot AE analysis</span></div>
+<div class="stat"><b>R + SAS</b><span>double programming, matching results</span></div>
+<div class="stat"><b>500+</b><span>participant records maintained</span></div>
+</div>
+</div></header>
+
+<div class="marquee">SDTM ✦ ADaM ✦ TLFs ✦ SAS ✦ R ✦ CDISC ✦ ICH-GCP ✦ 21 CFR PART 11</div>
+
+<section id="work"><div class="wrap">
+<div class="num">01 / SELECTED PROJECTS</div>
+<h2>Work that holds up to QC.</h2>
+<p class="sub">Each project is built in both SAS and R and cross-checked, the way it’s done on a real study.</p>
+<div class="grid">
+<a class="card" href="https://github.com/Rits19/adverse-events-summary-listing" target="_blank" rel="noopener">
+<div class="eyebrow">CDISC pilot data · SAS, R</div>
+<h3>Adverse Events Summary and Listing</h3>
+<p>Derived the treatment-emergent AE flag from SDTM AE and DM, validated it against the official ADAE, fixed 4 mismatches and matched all 1,191 events. Produced an AE summary by body system, a severe-event listing and Fisher’s exact test, reproduced in SAS.</p>
+<div class="kpi">254 patients · 1,191 events matched</div>
+<div class="chips"><span class="chip">SDTM</span><span class="chip">ADAE</span><span class="chip">Double programming</span></div>
+<span class="more">View on GitHub ↗</span></a>
+
+<a class="card" href="https://github.com/Rits19/career-healthcare-intelligence" target="_blank" rel="noopener">
+<div class="eyebrow">Synthetic data · SAS, R</div>
+<h3>Clinical Trial Analysis: SDTM to ADaM, TLFs and MMRM</h3>
+<p>End-to-end workflow on a synthetic heart failure trial: DM, AE and LB to ADSL, ADAE and ADLB, with TLFs in R. MMRM fitted in R (nlme) and SAS (PROC MIXED) with matching treatment effects and standard errors at every visit.</p>
+<div class="kpi">120 subjects · PROC COMPARE: no unequal values</div>
+<div class="chips"><span class="chip">ADaM</span><span class="chip">MMRM</span><span class="chip">PROC MIXED</span></div>
+<span class="more">View on GitHub ↗</span></a>
+
+<a class="card" href="https://github.com/Rits19/baseline-demographics-table" target="_blank" rel="noopener">
+<div class="eyebrow">CDISC pilot ADSL · SAS, R</div>
+<h3>Baseline Demographics Table</h3>
+<p>A baseline demographics table by treatment arm, produced in both SAS and R from the CDISC pilot ADSL data.</p>
+<div class="chips"><span class="chip">ADSL</span><span class="chip">TLF</span><span class="chip">PROC REPORT</span></div>
+<span class="more">View on GitHub ↗</span></a>
+
+<a class="card" href="https://github.com/Rits19/heart-failure-survival-analysis" target="_blank" rel="noopener">
+<div class="eyebrow">Public data · R, SAS</div>
+<h3>Heart Failure Survival Analysis</h3>
+<p>Kaplan-Meier curves, log-rank tests and Cox regression, performed in both R and SAS.</p>
+<div class="chips"><span class="chip">Kaplan-Meier</span><span class="chip">Cox</span><span class="chip">PROC PHREG</span></div>
+<span class="more">View on GitHub ↗</span></a>
+</div>
+</div></section>
+
+<section id="toolkit"><div class="wrap">
+<div class="num">02 / MY TOOLKIT</div>
+<h2>From raw data to submission-ready.</h2>
+<p class="sub">Programming depth, CDISC knowledge and a validation-first habit.</p>
+<div class="grid">
+<div class="card"><h3>SAS programming</h3><div class="chips"><span class="chip">Base SAS</span><span class="chip">Macros</span><span class="chip">DATA step</span><span class="chip">PROC SQL</span><span class="chip">MEANS</span><span class="chip">FREQ</span><span class="chip">REPORT</span><span class="chip">GLM</span><span class="chip">MIXED</span><span class="chip">COMPARE</span><span class="chip">LIFETEST</span><span class="chip">PHREG</span></div></div>
+<div class="card"><h3>CDISC and clinical</h3><div class="chips"><span class="chip">SDTM: DM, AE, LB</span><span class="chip">ADaM: ADSL, ADAE, ADLB</span><span class="chip">Controlled Terminology</span><span class="chip">Define-XML</span><span class="chip">MedDRA</span><span class="chip">TLF shells</span><span class="chip">Protocol</span><span class="chip">SAP</span></div></div>
+<div class="card"><h3>Validation and compliance</h3><div class="chips"><span class="chip">Double programming</span><span class="chip">QC review</span><span class="chip">Pinnacle 21</span><span class="chip">ICH-GCP</span><span class="chip">21 CFR Part 11</span><span class="chip">SOPs</span><span class="chip">Issue logs</span></div></div>
+<div class="card"><h3>Other languages and tools</h3><div class="chips"><span class="chip">R: tidyverse, nlme, survival</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Git/GitHub</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Streamlit</span></div></div>
+<div class="card"><h3>Statistics</h3><div class="chips"><span class="chip">Hypothesis testing</span><span class="chip">ANOVA</span><span class="chip">Chi-square</span><span class="chip">Fisher’s exact</span><span class="chip">Regression</span><span class="chip">MMRM</span><span class="chip">Kaplan-Meier</span><span class="chip">Log-rank</span><span class="chip">Cox regression</span></div></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="num">03 / THE JOURNEY</div>
+<h2>Always learning. Always validating.</h2>
+<p class="sub">From managing healthcare programme data to programming clinical trial datasets.</p>
+<div class="tl">
+<div class="job"><div class="d">Dec 2025 – Present · Current</div><h3>Trainee Statistical Programmer, Biostatistics Support</h3><div class="o">AGenome Research · Pune</div>
+<ul><li>Validated clinical trial datasets for missing, duplicate, inconsistent and out-of-range values, documenting each finding in issue logs.</li>
+<li>Produced descriptive statistics in SAS and R and supported analysis datasets and TLFs on CDISC SDTM/ADaM under senior review.</li>
+<li>Cross-checked outputs through QC review and kept SOP-compliant, audit-ready documentation.</li></ul></div>
+<div class="job"><div class="d">Apr 2024 – Dec 2025</div><h3>Coordinator, Healthcare Division</h3><div class="o">MITCON Consultancy &amp; Engineering Services · Mumbai</div>
+<ul><li>Maintained and verified records for 500+ participants on a programme management platform and resolved data discrepancies.</li>
+<li>Prepared recurring MIS reports and tracking sheets in Excel and Google Sheets, and organised audit documentation.</li></ul></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="num">04 / THE PERSON BEHIND THE WORK</div>
+<h2>Statistician by training. Programmer by practice.</h2>
+<p class="sub">I work with CDISC standards, the Protocol and SAP, ICH-GCP and 21 CFR Part 11. I’m looking for a Statistical Programmer I or Clinical SAS Programmer role at a CRO or pharma company, open to relocation and hybrid or remote work, with a negotiable notice period.</p>
+<div class="two">
+<div class="stat"><span>EDUCATION</span><br><b style="font-size:18px">M.Sc. Statistics</b><span>Shivaji University, Kolhapur · 2021–2023 · First Class</span></div>
+<div class="stat"><span>EDUCATION</span><br><b style="font-size:18px">B.Sc. Statistics</b><span>Shivaji University, Kolhapur · 2018–2021 · First Class with Distinction</span></div>
+<div class="stat"><span>CERTIFICATION</span><br><b style="font-size:18px">SAS Base Programming</b><span>Exam preparation in progress</span></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact">
+<div class="num">05 / LET’S WORK TOGETHER</div>
+<h2>Hiring for clinical programming?</h2>
+<p class="sub" style="margin-inline:auto">Mumbai, India · open to relocation, hybrid and remote.</p>
+<a class="mail" href="mailto:rutujachougale19@gmail.com">rutujachougale19@gmail.com</a>
+<div class="cta" style="justify-content:center">
+<a class="btn p" href="https://linkedin.com/in/rits19" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a class="btn" href="https://github.com/Rits19" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="btn" href="tel:+917083726611">+91 7083726611</a>
+</div></div>
+</div></section>
+
+<footer>© 2026 Rutuja Chougale · <a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
